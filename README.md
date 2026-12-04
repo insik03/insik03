@@ -1,38 +1,63 @@
-<h1 align="center">Insik Yoo · 유인식</h1>
-<p align="center"><strong>Robot learning at MICLAB · Backend education at BCSD Lab</strong><br>
-<sub>Computer Science and Engineering undergraduate at KOREATECH</sub></p>
+<h1 align="center">Hi, I’m Insik 👋</h1>
+<p align="center"><strong>유인식 · Undergraduate researcher at MICLAB, KOREATECH</strong></p>
+<p align="center"><a href="https://insik03.github.io/">Portfolio</a> · <a href="https://insik03.github.io/ko.html">한국어 포트폴리오</a> · <a href="mailto:dbdlstlr25@koreatech.ac.kr">dbdlstlr25@koreatech.ac.kr</a></p>
 
-<p align="center">
-  <a href="https://insik03.github.io/"><img alt="Portfolio in English" src="https://img.shields.io/badge/Portfolio-English-205C73?style=flat-square"></a>
-  <a href="https://insik03.github.io/ko.html"><img alt="한국어 포트폴리오" src="https://img.shields.io/badge/Portfolio-%ED%95%9C%EA%B5%AD%EC%96%B4-36596A?style=flat-square"></a>
+I teach a four-legged robot to find its way around obstacles in simulation. When it gets stuck, I replay the run to see what it did. Next, I want to try navigation and manipulation policies on real robots.
+
+Outside the lab, I build web services and lead backend education at BCSD Lab.
+
+## 🧰 My toolkit
+
+<p><strong>Robot learning &amp; simulation</strong><br>
+<img alt="Python" src="https://img.shields.io/badge/Python-356181?style=flat-square&amp;logo=python&amp;logoColor=white">
+<img alt="Isaac Lab" src="https://img.shields.io/badge/Isaac%20Lab-41683E?style=flat-square&amp;logo=nvidia&amp;logoColor=white">
+<img alt="Stable-Baselines3" src="https://img.shields.io/badge/Stable--Baselines3-445E81?style=flat-square">
+<img alt="HighwayEnv" src="https://img.shields.io/badge/HighwayEnv-40696A?style=flat-square">
 </p>
 
-I study how four-legged robots learn to navigate around obstacles. What interests me most is what happens on a failed run. Did the robot turn in place? Did it stop moving toward the goal? I use rollout videos and logs to answer those questions in simulation. Next, I’d like to study how navigation and manipulation policies behave on real robots.
+<p><strong>Backend &amp; data</strong><br>
+<img alt="Java" src="https://img.shields.io/badge/Java-8B4B36?style=flat-square">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-42743B?style=flat-square&amp;logo=springboot&amp;logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-216B62?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-396588?style=flat-square&amp;logo=postgresql&amp;logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-356782?style=flat-square&amp;logo=mysql&amp;logoColor=white">
+<img alt="Redis" src="https://img.shields.io/badge/Redis-93403A?style=flat-square&amp;logo=redis&amp;logoColor=white">
+</p>
 
-## From my experiments
+<p><strong>AI apps &amp; game development</strong><br>
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-454B54?style=flat-square&amp;logo=ollama&amp;logoColor=white">
+<img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-525F99?style=flat-square&amp;logo=googlegemini&amp;logoColor=white">
+<img alt="Unreal Engine" src="https://img.shields.io/badge/Unreal%20Engine-3B444F?style=flat-square&amp;logo=unrealengine&amp;logoColor=white">
+</p>
 
-**[ANYmal-C obstacle navigation](https://insik03.github.io/anymal-c.html)** · I trained PPO and SAC on the same simulated course, with the same LiDAR inputs, rewards, and locomotion controller. PPO reached the goal more often, but it also hit the rotation limit more often. Timeouts were a common failure for SAC.
+## 🔧 What I’ve built
 
-| PPO · Rotation-limit stop | SAC · Timeout |
-| :--- | :--- |
-| [![ANYmal-C turning near the start of the course in a PPO rollout](https://insik03.github.io/assets/anymal-ppo-turn.webp)](https://insik03.github.io/anymal-c.html#results) | [![ANYmal-C near the start of the course when a SAC rollout timed out](https://insik03.github.io/assets/anymal-sac-timeout.webp)](https://insik03.github.io/anymal-c.html#results) |
+**[숨은길 · Sumeungil](https://github.com/insik03/sumeungil)**  
+I led a travel planner that turns “here’s the kind of trip I want” into a route on a map. I built the preference controls and connected Gemini to real destination candidates. [See the planner change](https://github.com/insik03/sumeungil/pull/95) · [My pull requests](https://github.com/insik03/sumeungil/pulls?q=is%3Apr+author%3Ainsik03)
 
-## Things I’ve built
+**[ANYmal-C navigation](https://insik03.github.io/anymal-c.html)**  
+I compared PPO and SAC on the same Isaac Lab obstacle course. PPO reached the goal more often, but sometimes kept turning until the run stopped. SAC often ran out of time.
 
-**[Sumeungil · 숨은길](https://github.com/insik03/sumeungil)** is the travel planner I led. I built the controls travelers use to specify their preferences and the map that shows their itinerary. I also updated the planner to choose destinations from real candidate spots when someone describes a trip in their own words. [Planner PR #95](https://github.com/insik03/sumeungil/pull/95) · [All my Sumeungil PRs](https://github.com/insik03/sumeungil/pulls?q=is%3Apr+author%3Ainsik03)
+<details>
+<summary>See two runs that went wrong</summary>
 
-- **[Recycling sorting robot](https://insik03.github.io/#so101)** · For our capstone, I designed rubber-padded gripper jaws and a separate attachment for picking up empty 2 L bottles by the neck. So far I’ve checked the fit in CAD.
-- **[Night Rules](https://github.com/insik03/night-rules)** · My solo Unreal Engine horror prototype. A handprint on the boarding-house wall only appears when the player shines a UV flashlight on it.
+**PPO · Hit the rotation limit**  
+<img src="https://insik03.github.io/assets/anymal-ppo-turn.webp" width="360" alt="ANYmal-C turning near the start of the obstacle course">
 
-## Tools I use
+**SAC · Ran out of time**  
+<img src="https://insik03.github.io/assets/anymal-sac-timeout.webp" width="360" alt="ANYmal-C still near the starting area when the rollout timed out">
 
-| Robot learning & simulation | Backend |
-| :--- | :--- |
-| Python · Isaac Lab · Stable-Baselines3 · HighwayEnv | Java · Spring Boot · Redis · PostgreSQL |
+</details>
 
-## Recognition
+**A few more projects**
 
-- **Best Paper Award** · 7th Symposium of the Cyber-Physical Convergence Industry Forum, 2026. First author of the ANYmal-C navigation study.
-- **Honorable Mention, Technology Entrepreneurship** · 2026 Chungnam Anchor Startup Idea Competition.
+- [Tollm](https://github.com/insik03/Tollm) · I used Spring Boot and Redis to limit requests and cache responses across LLM providers.
+- [Recycling robot arm](https://insik03.github.io/#so101) · I designed a gripper attachment for empty 2 L bottles and checked the fit in CAD.
+- [Night Rules](https://github.com/insik03/night-rules) · My solo Unreal Engine horror prototype. Shine a UV flashlight on the wall and a hidden handprint appears.
 
-I welcome inquiries about internships and industry-sponsored scholarships. [dbdlstlr25@koreatech.ac.kr](mailto:dbdlstlr25@koreatech.ac.kr)
+## 🏅 Highlights
+
+- **Best Paper Award** for the ANYmal-C study, as first author · 7th Symposium of the Cyber-Physical Convergence Industry Forum, 2026.
+- **Honorable Mention** in Technology Entrepreneurship · Chungnam Anchor Startup Idea Competition, 2026.
+
+I’d love to hear about internships and industry-sponsored scholarships. [Get in touch](mailto:dbdlstlr25@koreatech.ac.kr).
