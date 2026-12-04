@@ -1,52 +1,38 @@
 <h1 align="center">Insik Yoo · 유인식</h1>
-<p align="center"><strong>Robot Learning · Quadruped Navigation · Backend Engineering</strong><br>
-<sub>Undergraduate Researcher, MICLAB · Computer Science and Engineering, KOREATECH</sub></p>
+<p align="center"><strong>Robot learning at MICLAB · Backend education at BCSD Lab</strong><br>
+<sub>Computer Science and Engineering undergraduate at KOREATECH</sub></p>
 
 <p align="center">
   <a href="https://insik03.github.io/"><img alt="Portfolio in English" src="https://img.shields.io/badge/Portfolio-English-205C73?style=flat-square"></a>
   <a href="https://insik03.github.io/ko.html"><img alt="한국어 포트폴리오" src="https://img.shields.io/badge/Portfolio-%ED%95%9C%EA%B5%AD%EC%96%B4-36596A?style=flat-square"></a>
-  <a href="mailto:dbdlstlr25@koreatech.ac.kr"><img alt="Email Insik Yoo" src="https://img.shields.io/badge/Email-Contact-495057?style=flat-square&amp;logo=maildotru&amp;logoColor=white"></a>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I study how four-legged robots learn to navigate around obstacles. What interests me most is what happens on a failed run. Did the robot turn in place? Did it stop moving toward the goal? I use rollout videos and logs to answer those questions in simulation. Next, I’d like to study how navigation and manipulation policies behave on real robots.
 
-<h3>About me</h3>
-<p>I study how quadruped robots learn to navigate around obstacles at MICLAB. I also lead backend education at BCSD Lab.</p>
-<p>I’m happy to hear about internships and industry-sponsored scholarships.</p>
+## From my experiments
 
-</td>
-<td width="50%" valign="top">
+**[ANYmal-C obstacle navigation](https://insik03.github.io/anymal-c.html)** · I trained PPO and SAC on the same simulated course, with the same LiDAR inputs, rewards, and locomotion controller. PPO reached the goal more often, but it also hit the rotation limit more often. Timeouts were a common failure for SAC.
 
-<h3>Research interests</h3>
-<ul>
-<li>Understanding why navigation policies stall, turn, or miss a goal</li>
-<li>Transferring navigation and manipulation policies from simulation to real robots</li>
-</ul>
+| PPO · Rotation-limit stop | SAC · Timeout |
+| :--- | :--- |
+| [![ANYmal-C turning near the start of the course in a PPO rollout](https://insik03.github.io/assets/anymal-ppo-turn.webp)](https://insik03.github.io/anymal-c.html#results) | [![ANYmal-C near the start of the course when a SAC rollout timed out](https://insik03.github.io/assets/anymal-sac-timeout.webp)](https://insik03.github.io/anymal-c.html#results) |
 
-</td>
-</tr>
-</table>
+## Things I’ve built
 
-<h3 align="center">Tech stack</h3>
+**[Sumeungil · 숨은길](https://github.com/insik03/sumeungil)** is the travel planner I led. I built the controls travelers use to specify their preferences and the map that shows their itinerary. I also updated the planner to choose destinations from real candidate spots when someone describes a trip in their own words. [Planner PR #95](https://github.com/insik03/sumeungil/pull/95) · [All my Sumeungil PRs](https://github.com/insik03/sumeungil/pulls?q=is%3Apr+author%3Ainsik03)
 
-<p align="center"><strong>Robot learning &amp; simulation</strong><br>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-  <img alt="Isaac Lab" src="https://img.shields.io/badge/Isaac%20Lab-497326?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white">
-  <img alt="Stable-Baselines3" src="https://img.shields.io/badge/Stable--Baselines3-435495?style=for-the-badge">
-  <img alt="HighwayEnv" src="https://img.shields.io/badge/HighwayEnv-2D625F?style=for-the-badge">
-</p>
+- **[Recycling sorting robot](https://insik03.github.io/#so101)** · For our capstone, I designed rubber-padded gripper jaws and a separate attachment for picking up empty 2 L bottles by the neck. So far I’ve checked the fit in CAD.
+- **[Night Rules](https://github.com/insik03/night-rules)** · My solo Unreal Engine horror prototype. A handprint on the boarding-house wall only appears when the player shines a UV flashlight on it.
 
-<p align="center"><strong>Backend</strong><br>
-  <img alt="Java" src="https://img.shields.io/badge/Java-8D4935?style=for-the-badge">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-467931?style=for-the-badge&amp;logo=springboot&amp;logoColor=white">
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-A43330?style=for-the-badge&amp;logo=redis&amp;logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-41658B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
-</p>
+## Tools I use
 
-### Selected work
+| Robot learning & simulation | Backend |
+| :--- | :--- |
+| Python · Isaac Lab · Stable-Baselines3 · HighwayEnv | Java · Spring Boot · Redis · PostgreSQL |
 
-- **[Sumeungil · 숨은길](https://github.com/insik03/sumeungil)** — I led the team behind this travel planner and built the preference controls and route displays for AI-generated itineraries. [My pull requests](https://github.com/insik03/sumeungil/pulls?q=is%3Apr+author%3Ainsik03)
-- **[ANYmal-C obstacle navigation](https://insik03.github.io/anymal-c.html)** — I compared PPO and SAC on the same simulated course and used rollout videos and logs to examine why each policy failed.
-- **[Night Rules](https://github.com/insik03/night-rules)** — My solo Unreal Engine horror prototype. Players investigate a boarding house with a UV flashlight that reveals hidden clues.
+## Recognition
+
+- **Best Paper Award** · 7th Symposium of the Cyber-Physical Convergence Industry Forum, 2026. First author of the ANYmal-C navigation study.
+- **Honorable Mention, Technology Entrepreneurship** · 2026 Chungnam Anchor Startup Idea Competition.
+
+I welcome inquiries about internships and industry-sponsored scholarships. [dbdlstlr25@koreatech.ac.kr](mailto:dbdlstlr25@koreatech.ac.kr)
