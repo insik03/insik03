@@ -4,7 +4,7 @@
 
 I teach a four-legged robot to find its way around obstacles in simulation. When it gets stuck, I replay the run to see what it did. Next, I want to try navigation and manipulation policies on real robots.
 
-Outside the lab, I build web services and lead backend education at BCSD Lab.
+I also build web services and lead backend education at BCSD Lab, a student software development club at KOREATECH.
 
 ## 🧰 My toolkit
 
@@ -28,6 +28,11 @@ Outside the lab, I build web services and lead backend education at BCSD Lab.
 <img alt="Ollama" src="https://img.shields.io/badge/Ollama-454B54?style=flat-square&amp;logo=ollama&amp;logoColor=white">
 <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-525F99?style=flat-square&amp;logo=googlegemini&amp;logoColor=white">
 <img alt="Unreal Engine" src="https://img.shields.io/badge/Unreal%20Engine-3B444F?style=flat-square&amp;logo=unrealengine&amp;logoColor=white">
+</p>
+
+<p><strong>AI coding tools</strong><br>
+<img alt="Codex" src="https://img.shields.io/badge/Codex-334F56?style=flat-square">
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-925537?style=flat-square">
 </p>
 
 ## 🔧 What I’ve built
