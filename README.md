@@ -47,10 +47,10 @@ I compared PPO and SAC on the same Isaac Lab obstacle course. PPO reached the go
 <summary>See two runs that went wrong</summary>
 
 **PPO · Hit the rotation limit**  
-<img src="https://insik03.github.io/assets/anymal-ppo-turn.webp" width="360" alt="ANYmal-C turning near the start of the obstacle course">
+<a href="https://insik03.github.io/assets/anymal-ppo-failure-motion.webp"><img src="https://insik03.github.io/assets/anymal-ppo-failure-motion.webp" width="620" alt="Six PPO poses show forward progress and heading changes before the cumulative rotation limit stopped the run. Three close-ups show individual frames."></a>
 
 **SAC · Ran out of time**  
-<img src="https://insik03.github.io/assets/anymal-sac-timeout.webp" width="360" alt="ANYmal-C still near the starting area when the rollout timed out">
+<a href="https://insik03.github.io/assets/anymal-sac-failure-motion.webp"><img src="https://insik03.github.io/assets/anymal-sac-failure-motion.webp" width="620" alt="Six overlapping SAC poses near the starting point. Close-ups at 0.2, 12.2 and 29.8 seconds show how little the robot advanced before timeout."></a>
 
 </details>
 
